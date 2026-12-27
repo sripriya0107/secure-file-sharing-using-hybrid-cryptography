@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Secrets and credentials
+.env
+*.pem
+*.key
+secrets/
+credentials/
+
+# Local data
+*.db
+*.sqlite3
+received_files/
+sent_files/
+
+# OS files
+.DS_Store
